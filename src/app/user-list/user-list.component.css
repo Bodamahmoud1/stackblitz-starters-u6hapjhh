@@ -1,0 +1,107 @@
+:host {
+  display: block;
+}
+
+.card {
+  min-height: 250px;
+  padding: 30px;
+  border: 1px solid #e4e8f0;
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 14px 40px rgb(31 48 82 / 7%);
+}
+
+.heading-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  color: #5267d8;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+h2 {
+  margin: 0;
+  color: #172033;
+  font-size: 1.45rem;
+}
+
+.count {
+  display: grid;
+  width: 38px;
+  height: 38px;
+  place-items: center;
+  border-radius: 50%;
+  background: #eef0ff;
+  color: #5267d8;
+  font-weight: 800;
+}
+
+.empty,
+.footnote {
+  color: #68738a;
+  line-height: 1.5;
+}
+
+.empty {
+  margin-top: 32px;
+}
+
+ul {
+  display: grid;
+  gap: 12px;
+  margin: 26px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  padding: 12px 14px;
+  border: 1px solid #edf0f5;
+  border-radius: 10px;
+  background: #fbfcff;
+}
+
+.username {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #26334d;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 750;
+}
+
+.username:hover {
+  text-decoration: underline;
+}
+
+.username:focus-visible {
+  border-radius: 3px;
+  outline: 3px solid rgb(82 103 216 / 25%);
+}
+
+.username.short-password {
+  color: #c5323f;
+}
+
+.hint {
+  color: #c5323f;
+  font-size: 0.8rem;
+}
+
+.footnote {
+  margin: 18px 0 0;
+  font-size: 0.88rem;
+}

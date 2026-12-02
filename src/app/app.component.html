@@ -1,0 +1,12 @@
+<main class="page-shell">
+  <header class="page-header">
+    <p class="eyebrow">Simple account manager</p>
+    <h1>User registration</h1>
+    <p>Register users and manage your list in one place.</p>
+  </header>
+
+  <div class="content-grid">
+    <app-register [users]="users" (userRegistered)="addUser($event)"></app-register>
+    <app-user-list [users]="users" (userDeleted)="removeUser($event)"></app-user-list>
+  </div>
+</main>

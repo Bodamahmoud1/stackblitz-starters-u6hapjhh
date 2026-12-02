@@ -1,0 +1,32 @@
+<section class="card" aria-labelledby="register-heading">
+  <p class="eyebrow">Get started</p>
+  <h2 id="register-heading">Create an account</h2>
+  <p class="description">Add a username and password to the registered users list.</p>
+
+  <form (ngSubmit)="register()" #registrationForm="ngForm">
+    <label for="username">Username</label>
+    <input
+      id="username"
+      name="username"
+      type="text"
+      autocomplete="username"
+      placeholder="e.g. Ahmed"
+      [(ngModel)]="username"
+      required
+    />
+
+    <label for="password">Password</label>
+    <input
+      id="password"
+      name="password"
+      type="password"
+      autocomplete="new-password"
+      placeholder="Enter a password"
+      [(ngModel)]="password"
+      required
+    />
+
+    <p class="error" role="alert" *ngIf="errorMessage">{{ errorMessage }}</p>
+    <button type="submit" [disabled]="registrationForm.invalid">Sign up</button>
+  </form>
+</section>

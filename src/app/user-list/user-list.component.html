@@ -1,0 +1,25 @@
+<section class="card" aria-labelledby="users-heading">
+  <div class="heading-row">
+    <div>
+      <p class="eyebrow">Directory</p>
+      <h2 id="users-heading">Registered users</h2>
+    </div>
+    <span class="count" aria-label="Number of registered users">{{ users.length }}</span>
+  </div>
+
+  <p class="empty" *ngIf="users.length === 0">No users yet. Sign up to add the first one.</p>
+
+  <ul *ngIf="users.length > 0">
+    <li *ngFor="let user of users">
+      <button
+        type="button"
+        class="username"
+        [class.short-password]="user.password.length < 5"
+        [attr.aria-label]="'Delete ' + user.username"
+        (click)="deleteUser(user)"
+      >{{ user.username }}</button>
+      <span class="hint" *ngIf="user.password.length < 5">Password is shorter than 5 characters</span>
+    </li>
+  </ul>
+  <p class="footnote" *ngIf="users.length > 0">Select a username to remove that user.</p>
+</section>
